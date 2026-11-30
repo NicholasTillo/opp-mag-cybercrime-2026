@@ -1,0 +1,49 @@
+Update this Slido event so its polls match the list below exactly.
+
+1. Delete any poll that is not in this list, including the warm-up poll "Which clip is the real technician?" (Clip A / Clip B).
+2. Keep exactly six multiple-choice polls, in this order: Decision 1 to Decision 6.
+3. Use the question and option text exactly as written, word for word. No rewording, shortening, emojis or extra options.
+4. Keep the options in the order given, labelled A, B, C, D. Each participant picks one option.
+5. Do not mark any option as correct. Hide results from participants until the presenter reveals them.
+
+DECISION 1
+You have four victim files. Which one do you investigate first?
+A. A cloned voice posing as the help desk talked an employee into installing remote support software.
+B. A deepfake video call from the "CFO" instructed finance staff to wire funds and share logins.
+C. An AI-written email, built from scraped social media, delivered a fake invoice.
+D. A fake persona befriended a staff member online over several weeks, then sent the link.
+
+DECISION 2
+Which part of the supply chain do you pursue?
+A. Follow the cryptocurrency used to buy the stealer on a dark web market.
+B. Pursue the stolen data being sold on a forum to unknown buyers.
+C. Pursue both the broker who sold the access and the suspects who bought it.
+D. Go after the bulletproof host (a hosting company that ignores police requests) hiding the command server.
+
+DECISION 3
+You need the victim's logs and server images. How do you get them?
+A. Obtain a production order to the victim for the logs and images before taking anything.
+B. Take the material on consent, with the victim's counsel present.
+C. Ask the victim's cloud or IT provider directly, without a production order.
+D. Seize the victim's servers under warrant.
+
+DECISION 4
+The company says Canadian law does not apply to it. How do you get the records?
+A. Ask the International Assistance Group to send an MLAT request to the company's home country.
+B. Obtain a Canadian production order, relying on the company's virtual presence in Canada.
+C. Ask for voluntary compliance through the company's Canadian counsel.
+D. Use the records from the Dutch and FBI seizure instead.
+
+DECISION 5
+A locked phone and a locked laptop. How do you get in?
+A. Seek a court order requiring him to disclose the passcode.
+B. Obtain a warrant authorizing police to use his fingerprint or face to unlock the phone at arrest.
+C. Install a pole camera outside his residence and covertly record him entering the passcode before the arrest.
+D. Rely on forensic tools, or wait for a vulnerability, without compelling him.
+
+DECISION 6
+Victim payments are in those wallets and can move in seconds. How do you seize the cryptocurrency?
+A. Obtain a digital assets warrant in advance and seize the cryptocurrency pursuant to the warrant at the time of takedown.
+B. Seize the cryptocurrency wallet now and apply for a separate warrant to access and transfer the funds.
+C. Transfer the funds to a police wallet immediately and seek authorization afterwards.
+D. Leave the funds where they are and watch the blockchain.

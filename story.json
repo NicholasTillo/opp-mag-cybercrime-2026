@@ -1,0 +1,540 @@
+{
+	"_about": "The show opens on a holding title with the Slido details (\"join\": true), left up while the room fills; Space starts four 911 calls (call-1.ogg to call-4.ogg, one per victim file in poll 1, played in the order 2, 4, 3, 1), shown as four caller boxes over black (\"caller\": [name, role]); the one speaking is lit, with a voice graph of its recording. \"lines\" is the script and the timing when no file exists; it is not shown. A call moves on when its recording ends. Incident Commander simulation, project code name Operation Skeleton Key (SuspiciousChestStudios). Follows the consultant's 'scenario framework v1' of Nov 16, 2026: six parts in incident order, the framework's own choices in each, simulation starting at victim notification and turnover (Part 3), Parts 1 and 2 as backstory. FICTIONAL; the spine is the Oct 28, 2024 RedLine/META takedown. Company and malware names are invented; police services and partners are named with the consultant's approval. This file is the source: edit it directly. 'minutes' is the clock length; 'at' is elapsed seconds on it. Lines are 'style|text' (styles in ui/dashboard.gd); no prefix means body text. Call lines may be 'seconds|text' to time captions to audio. 'media' is a file or list from the media folder: pictures are pinned up (first four found), an .ogv video takes the screen. 'audio' plays a sound on a beat or an option's result. 'vignette' on a card shows an animation when no picture is found. 'part' [heading, subline] sets the top-left header from that beat on. Options: 'risk': true = open to challenge (two or more give the partial ending; 'trial' is the line shown there); 'days' = days lost; 'flag' names the choice, and any later card, inject or option can add lines for it with 'when': {flag: [lines]}. Missing media is skipped; see docs/ASSETS.md. LEGAL CONTENT IS UNCHECKED: see docs/QUESTIONS.md.",
+	"autoplay": false,
+	"minutes": 30,
+	"name": "INCIDENT COMMANDER SIMULATION",
+	"file": "OPP  ·  MAG  ·  JOINT INCIDENT COMMAND  ·  FILE 26-1028",
+	"slido": "#INCIDENTCOMMANDER",
+	"beats": [
+		{
+			"type": "title",
+			"join": true,
+			"qr": "slido-qr.png",
+			"text": "THE REDLINE\nBUST"
+		},
+		{
+			"type": "call",
+			"audio": [ "ring.ogg", "call-2.ogg", "hangup.wav" ],
+			"caller": [ "RICHARD HALE", "OWNER  ·  ENGINEERING FIRM" ],
+			"lines": [
+				"3|DISPATCHER: 911, do you need police, fire or ambulance?",
+				"11|RICHARD: Police. I run an engineering firm. Yesterday my finance team was on a video call with our CFO. He told them to wire four hundred thousand dollars and send him their logins... and they did.",
+				"3|DISPATCHER: Okay, sir. Have you spoken to your CFO?",
+				"6|RICHARD: He's standing right here. He was on a flight from Calgary the whole time. So who was my team talking to?"
+			]
+		},
+		{
+			"type": "call",
+			"audio": [ "ring-short.ogg", "call-4.ogg", "hangup.wav" ],
+			"caller": [ "SARAH BOUCHARD", "CLERK  ·  TOWN OFFICE" ],
+			"lines": [
+				"3|DISPATCHER: 911, do you need police, fire or ambulance?",
+				"7|SARAH: Police. I'm sorry, I have my kids in the car, but I work at the town office and I think I did something terrible.",
+				"3|DISPATCHER: Okay. Take a breath. Tell me what happened.",
+				"10|SARAH: Our whole network is shut down, and I think it's because of me. For weeks I was talking online with a woman I thought was my friend. Yesterday she sent me a link to some photos... and I opened it on my work computer."
+			]
+		},
+		{
+			"type": "call",
+			"audio": [ "ring-short.ogg", "call-3.ogg", "hangup.wav" ],
+			"caller": [ "MARGARET DOYLE", "BOOKKEEPER  ·  ACCOUNTING PRACTICE" ],
+			"lines": [
+				"2|DISPATCHER: 911, what's your emergency?",
+				"10|MARGARET: Yes, hello. I think our office has been robbed. Not a break-in, it's the money. Forty thousand dollars is gone from our account, and now none of us can get into the computers.",
+				"2|DISPATCHER: Okay, ma'am. Do you know how it happened?",
+				"10|MARGARET: I do the bookkeeping at my son's accounting practice. This morning I paid an invoice from one of our regular clients. It looked just like the ones they always send. I only opened the attachment to check the amount..."
+			]
+		},
+		{
+			"type": "call",
+			"audio": [ "ring-short.ogg", "call-1.ogg", "hangup.wav" ],
+			"caller": [ "JORDAN PATEL", "NEW HIRE  ·  PARTS DISTRIBUTOR" ],
+			"lines": [
+				"2|DISPATCHER: 911, what's your emergency?",
+				"10|JORDAN: Hi, um, I'm not sure if this is a 911 thing. I started here two weeks ago, and someone from IT called me. He sounded exactly like the guy who set up my laptop, and he walked me through installing a support tool.",
+				"2|DISPATCHER: Okay. What's happening now?",
+				"4|JORDAN: Now the mouse is moving on its own, and files are opening that I didn't touch."
+			]
+		},
+		{
+			"type": "card",
+			"at": 0,
+			"cue": "screens_on",
+			"part": [ "BRIEFING", "SIX PARTS  ·  FOUR LIVE DECISIONS" ],
+			"media": [ "victim-list.png", "08-2.jpg", "04-2.jpg", "06-2.jpg" ],
+			"lines": [
+				"tag|BRIEFING",
+				"head|You are the joint command team.",
+				"You are tasked with investigating the recent influx of fraud that has occurred over the past 4 months.",
+				"As a team, you will make decisions on how to proceed with the investigation, and solve the case.",
+				"Later screens depend on what you decide."
+			]
+		},
+		{
+			"type": "card",
+			"at": 60,
+			"part": [ "PART 1 OF 6  ·  ENTRY", "BACKSTORY" ],
+			"media": [ "deepfake-call.ogv", "voice-call.png", "deepfake-call.png", "phish-email.png", "persona-profile.png", "05-2.jpg", "04-3.jpg", "14-3.jpg", "02-3.jpg" ],
+			"lines": [
+				"tag|PART 1  ·  BACKSTORY  ·  ENTRY",
+				"head|Reason For Compromise",
+				"In all four cases, an employee was deceived into installing the stealer.",
+				"The deception used generated material: a cloned voice, a synthetic video call, an AI-written email and an invented online friend."
+			]
+		},
+		{
+			"type": "poll",
+			"id": "1",
+			"question": "You have four victim files. Which one do you investigate first?",
+			"options": [
+				{
+					"text": "A cloned voice posing as the help desk talked an employee into installing remote support software.",
+					"happened": "You obtain the call recording and the phone records. The call came from a number spoofed to look like the company's own help desk.",
+					"problem": "A cloned voice identifies no one. Tracing the spoofed number needs a production order to the carrier, and its records take five days to arrive.",
+					"days": 5,
+					"vignette": "voice",
+					"flag": "voice"
+				},
+				{
+					"text": "A deepfake video call from the \"CFO\" instructed finance staff to wire funds and share logins.",
+					"happened": "You recover the video file and the meeting logs, which the firm did not know it kept. The fake CFO joined from an IP address outside Canada.",
+					"problem": "Until the finance staff are ruled out as insiders, they are suspects as well as witnesses. Interviewing them and checking their accounts takes a week.",
+					"days": 7,
+					"vignette": "forensic",
+					"flag": "video"
+				},
+				{
+					"text": "An AI-written email, built from scraped social media, delivered a fake invoice.",
+					"happened": "You obtain the email headers and the attachment. Its hash matches one RedLine account in the partners' package, a direct link to a customer.",
+					"problem": "It is your strongest link, but a jury will need an expert to explain it. The forensic report on the attachment takes two days.",
+					"days": 2,
+					"vignette": "dm",
+					"flag": "phish"
+				},
+				{
+					"text": "A fake persona befriended a staff member online over several weeks, then sent the link.",
+					"happened": "You obtain six weeks of messages between the clerk and the fake friend. Their timing points to a sender working overnight, Ontario time.",
+					"problem": "The messages are personal, and all of them must be disclosed to the defence. Reviewing them takes four days, and the clerk is losing trust in you.",
+					"days": 4,
+					"vignette": "messages",
+					"flag": "groom"
+				}
+			]
+		},
+		{
+			"type": "card",
+			"media": [ "seizure-banner.png" ],
+			"lines": [
+				"tag|BACKGROUND",
+				"head|Investigation Findings:",
+				"The investigation reveals the information was stolen by the software known as RedLine, an information stealer rented out as a subscription globally.",
+				"On October 28, the Dutch National Police and the FBI, working through Eurojust, took down RedLine.",
+				"According to the briefing, they seized three servers, two domains and the channels used to sell it. The servers held the customer list and data taken from more than 1,200 infected machines."
+			]
+		},
+		{
+			"type": "card",
+			"media": [ "partner-package.png", "04-1.jpg", "01-1.jpg", "12-3.jpg" ],
+			"lines": [
+				"tag|BRIEFING",
+				"head|Investigation Findings:",
+				"Subscriber information for the RedLine accounts paid for from Ontario.",
+				"A list of Canadian organizations whose stolen credentials were used through those accounts: manufacturers, a municipality and several professional firms.",
+				"The IP addresses used to log in to those organizations' servers."
+			]
+		},
+		{
+			"type": "card",
+			"vignette": "voice",
+			"lines": [
+				"tag|BACKGROUND  ·  DEEPFAKES",
+				"head|Forty Second Clone.",
+				"Forty seconds of audio is enough to clone a voice.",
+				"Your analyst explains that as little as a voicemail greeting or a recorded meeting is enough, and that free tools can then make the voice say whatever is typed. Video needs slightly more material.",
+				"Most people do not question a voice they recognize."
+			]
+		},
+		{
+			"type": "card",
+			"at": 330,
+			"part": [ "PART 2 OF 6  ·  THE SUPPLY CHAIN", "BACKSTORY" ],
+			"media": [ "ashfall-store.png", "market-listing.png", "05-3.jpg", "03-3.jpg", "07-2.jpg" ],
+			"lines": [
+				"tag|PART 2  ·  BACKSTORY  ·  THE SUPPLY CHAIN",
+				"head|Continued Findings:",
+				"The malware was not written in Ontario.",
+				"It was bought, along with the hosting and, in some cases, the initial access.",
+				"The developer, the host, the broker and the buyer are usually different people in different countries."
+			]
+		},
+		{
+			"type": "card",
+			"vignette": "store",
+			"lines": [
+				"tag|BACKGROUND  ·  CYBERCRIME AS A SERVICE",
+				"head|A Rental Stealer.",
+				"Your intelligence analyst reports that the RedLine, sold on forums and Telegram for about US$150 a month",
+				"Access brokers sell their way into networks they have already compromised. Bulletproof hosts rent servers to criminals and ignore abuse complaints and police takedown requests.",
+				"But then where do you next go?"
+			]
+		},
+		{
+			"type": "poll",
+			"id": "2",
+			"question": "Which part of the supply chain do you pursue?",
+			"options": [
+				{
+					"text": "Follow the cryptocurrency used to buy the stealer on a dark web market.",
+					"happened": "You follow the payment. The seller is unidentified, so the money is your only lead.",
+					"problem": "It is the only lead at this level. If the payment trail stops, so does this line of inquiry.",
+					"vignette": "trace",
+					"flag": "market"
+				},
+				{
+					"text": "Pursue the stolen data being sold on a forum to unknown buyers.",
+					"happened": "You pursue the forum sales. The listings keep turning up more victims.",
+					"problem": "More victims means more notifications, and every one of them is another turnover decision.",
+					"vignette": "records",
+					"days": 3,
+					"flag": "forum"
+				},
+				{
+					"text": "Pursue both the broker who sold the access and the suspects who bought it.",
+					"happened": "You run the broker and the buyers as separate investigations.",
+					"problem": "At trial, each group will blame the other.",
+					"vignette": "broker",
+					"flag": "broker"
+				},
+				{
+					"text": "Go after the bulletproof host (a hosting company that ignores police requests) hiding the command server.",
+					"happened": "You pursue the infrastructure. Taking down the server would cut off every affiliate using it.",
+					"problem": "The host answers to its own country's courts, and a takedown needs that country's cooperation.",
+					"vignette": "servers",
+					"days": 4,
+					"flag": "hosting"
+				}
+			]
+		},
+		{
+			"type": "card",
+			"part": [ "PART 3 OF 6  ·  VICTIM TURNOVER", "LIVE INCIDENT  ·  DECISION 1 OF 4" ],
+			"vignette": "breadcrumb",
+			"lines": [
+				"tag|BACKGROUND  ·  VICTIM TURNOVER",
+				"head|What can an IP address tell you?",
+				"Your analyst points out that an IP address on its own is a number. With a subscriber record, it leads to a person and an address.",
+				"Crown counsel reminds the table that in R. v. Bykovets, the Supreme Court held that an IP address attracts a reasonable expectation of privacy.",
+				"For that reason, Crown will want to know who asked for the logs, who handed them over, and on what authority."
+			]
+		},
+		{
+			"type": "poll",
+			"id": "3",
+			"question": "You need the victim's logs and server images. How do you get them?",
+			"options": [
+				{
+					"text": "Obtain a production order to the victim for the logs and images before taking anything.",
+					"happened": "The order is signed four days later, and everything is produced under it.",
+					"problem": "For those four days the victim keeps running the same servers, and the oldest logs are overwritten.",
+					"vignette": "warrant",
+					"days": 4,
+					"set": { "Legal compliance": "green" }
+				},
+				{
+					"text": "Take the material on consent, with the victim's counsel present.",
+					"happened": "You have the logs and the images the next day.",
+					"problem": "Their counsel now says consent extended only to the firewall logs, and is claiming privilege over part of the image. The firewall logs also contain IP addresses associated with the suspects. At trial, the defence brings a Section 8 application to exclude these logs based on the ruling in Bykovets.",
+					"vignette": "evidence",
+					"risk": true,
+					"trial": "bad|Part 3: the material was taken on consent. Its scope is disputed, part of the image is under a privilege claim, and the defence argues the IP logs required an order.",
+					"set": { "Legal compliance": "amber" }
+				},
+				{
+					"text": "Ask the victim's cloud or IT provider directly, without a production order.",
+					"happened": "The provider will not act without an order. Once you have one, it produces clean copies.",
+					"problem": "The victim learns from its provider that police have been asking about it, and relations cool.",
+					"vignette": "preserve",
+					"days": 3,
+					"flag": "soured"
+				},
+				{
+					"text": "Seize the victim's servers under warrant.",
+					"happened": "You have everything, including the original hardware.",
+					"problem": "The company is offline for three days. Its lawyers file a challenge, and the story is in the news.",
+					"vignette": "search",
+					"days": 2,
+					"flag": "soured",
+					"set": { "Victim protection": "red" }
+				}
+			]
+		},
+		{
+			"type": "inject",
+			"at": 870,
+			"part": [ "PART 4 OF 6  ·  CROSS-BORDER EVIDENCE", "LIVE INCIDENT  ·  DECISION 2 OF 4" ],
+			"title": "THE COMPANY SAYS NO",
+			"media": [ "company-letter.png", "11-3.jpg", "12-3.jpg", "15-3.jpg" ],
+			"lines": [
+				"head|\"We are not subject to Canadian jurisdiction.\"",
+				"The logs lead to records held by a single company. It serves Canadian customers and accepts Canadian dollars, but has no office in Canada.",
+				"A request for logs is met with a swift decline.",
+				"The same question is before the Supreme Court in the Binance case."
+			],
+			"when": {
+				"market": [ "The company is the crypto exchange the stealer was paid through." ],
+				"forum": [ "The company hosts the forum where the stolen data is sold." ],
+				"broker": [ "The company is the escrow service the broker and the buyers both used." ],
+				"hosting": [ "The company is the reseller that fronts for the bulletproof host." ],
+				"soured": [ "Separately, your lead victim has stopped returning your calls." ]
+			}
+		},
+		{
+			"type": "card",
+			"vignette": "race",
+			"lines": [
+				"tag|BACKGROUND  ·  CROSS-BORDER EVIDENCE",
+				"head|Paths Forward.",
+				"Crown counsel sets out the options. A Canadian production order is quick, but a foreign company can refuse it and challenge it in court.",
+				"A mutual legal assistance (MLAT) request goes from the Department of Justice's International Assistance Group to its counterpart abroad, and a court there orders the records produced. Crown expects it to take months.",
+				"Your analyst warns that neither route helps if the records are deleted in the meantime."
+			]
+		},
+		{
+			"type": "poll",
+			"id": "4",
+			"question": "The company says Canadian law does not apply to it. How do you get the records?",
+			"options": [
+				{
+					"text": "Ask the International Assistance Group to send an MLAT request to the company's home country.",
+					"happened": "The International Assistance Group sends the request to the other country's central authority.",
+					"problem": "It will take months, and you have no say over whether the records are kept in the meantime.",
+					"vignette": "mlat",
+					"days": 12,
+					"set": { "International cooperation": "green" }
+				},
+				{
+					"text": "Obtain a Canadian production order, relying on the company's virtual presence in Canada.",
+					"happened": "The order is issued in two days and served.",
+					"problem": "The company has applied to set it aside. The question is still open at the Supreme Court, and this file could be the one that settles it.",
+					"vignette": "domestic",
+					"days": 5
+				},
+				{
+					"text": "Ask for voluntary compliance through the company's Canadian counsel.",
+					"happened": "Their counsel sends over account records within the week, as a courtesy.",
+					"problem": "The company decides what to send, and nothing compels it to send the rest. You also asked without an order, and the defence brings a Section 8 application at trial to exclude the records.",
+					"vignette": "coordinate",
+					"risk": true,
+					"trial": "bad|Part 4: the company provided its records voluntarily. The defence argues there was no lawful authority, and no way to know what was withheld.",
+					"set": { "Legal compliance": "amber" }
+				},
+				{
+					"text": "Use the records from the Dutch and FBI seizure instead.",
+					"happened": "The partners share what they seized, under their own orders. It covers part of what you need.",
+					"problem": "It covers only what was on those three servers and what the partners can share. What is missing is the material on your suspects.",
+					"vignette": "partners",
+					"days": 2,
+					"flag": "partners",
+					"set": {
+						"International cooperation": "green",
+						"Evidence integrity": "amber"
+					}
+				}
+			]
+		},
+		{
+			"type": "card",
+			"at": 1140,
+			"part": [ "PART 5 OF 6  ·  DEVICE PASSWORDS", "LIVE INCIDENT  ·  DECISION 3 OF 4" ],
+			"media": [ "lockscreen.png", "09-1.jpg", "08-3.jpg", "14-2.jpg" ],
+			"lines": [
+				"tag|PART 5  ·  ARRESTS",
+				"head|Arrests Made.",
+				"On information from the Dutch police and the FBI, you execute six search warrants in a single morning.",
+				"You seize a phone and a laptop from the lead suspect. Both are locked."
+			],
+			"when": {
+				"partners": [ "The partners' material identified his online handle and habits, but not his passcode." ]
+			}
+		},
+		{
+			"type": "card",
+			"vignette": "lock",
+			"lines": [
+				"tag|BACKGROUND  ·  DEVICE PASSWORDS",
+				"head|Two Locked Devices",
+				"Your digital forensics examiner advises that a modern phone can wipe itself after too many failed attempts, so guessing the passcode is not an option.",
+				"The passcode is known only to the suspect. The examiner notes that his fingerprint or face may also unlock the phone.",
+				"Crown counsel cautions that asking him for the passcode raises Section 7, and that using his fingerprint or watching him type raises Section 8."
+			]
+		},
+		{
+			"type": "poll",
+			"id": "5",
+			"question": "A locked phone and a locked laptop. How do you get in?",
+			"options": [
+				{
+					"text": "Seek a court order requiring him to disclose the passcode.",
+					"happened": "He complies. The phone is open.",
+					"problem": "You compel him to disclose the password and then use it against him. At trial, the court finds that this was a violation of his Section 7 right to pre-trial silence and excludes all evidence from the phone.",
+					"vignette": "interview",
+					"risk": true,
+					"flag": "opened",
+					"trial": "bad|Part 5: compelling the password is found to breach his right to silence, and all evidence from the phone is excluded.",
+					"set": { "Legal compliance": "red" }
+				},
+				{
+					"text": "Obtain a warrant authorizing police to use his fingerprint or face to unlock the phone at arrest.",
+					"happened": "The phone is unlocked in the driveway.",
+					"problem": "The courts have not settled how the Charter treats a compelled fingerprint. His trial may be where they do.",
+					"vignette": "lock",
+					"risk": true,
+					"flag": "opened",
+					"trial": "bad|Part 5: the court finds the compelled fingerprint was an unreasonable search, and all evidence from the phone is excluded.",
+					"set": { "Legal compliance": "amber" }
+				},
+				{
+					"text": "Install a pole camera outside his residence and covertly record him entering the passcode before the arrest.",
+					"happened": "Surveillance records him entering his passcode. The laptop uses the same code.",
+					"problem": "Nothing was compelled. The argument moves to Section 8 and whether he had a reasonable expectation of privacy while typing it.",
+					"vignette": "verify",
+					"days": 5,
+					"flag": "opened"
+				},
+				{
+					"text": "Rely on forensic tools, or wait for a vulnerability, without compelling him.",
+					"happened": "The lab opens the laptop after five weeks. The phone is still locked.",
+					"problem": "It is the strongest Charter position available. You may also go to trial without the phone.",
+					"vignette": "forensic",
+					"days": 10,
+					"set": {
+						"Legal compliance": "green",
+						"Evidence integrity": "amber"
+					}
+				}
+			]
+		},
+		{
+			"type": "card",
+			"at": 1380,
+			"part": [ "PART 6 OF 6  ·  SEIZING CRYPTOCURRENCY", "LIVE INCIDENT  ·  DECISION 4 OF 4" ],
+			"media": [ "wallets.jpg", "blockchain.png", "07-2.jpg", "07-3.jpg" ],
+			"lines": [
+				"tag|PART 6  ·  THE HOUSE",
+				"head|New Cold Storage Wallets Found",
+				"Blockchain records show victim payments sitting in wallets controlled by these devices.",
+				"You have seized the wallets lawfully under the search warrant, and you hold the private keys needed to move the funds.",
+				"But anyone else with the recovery phrase can also move them, from anywhere, in seconds."
+			],
+			"when": {
+				"opened": [ "His phone shows that a second person has the recovery phrase." ]
+			}
+		},
+		{
+			"type": "card",
+			"vignette": "wallet",
+			"lines": [
+				"tag|BACKGROUND  ·  SEIZING CRYPTOCURRENCY",
+				"head|Funds Stored Elsewhere.",
+				"Your cryptocurrency investigator explains that a cold storage wallet keeps a key offline, and that anyone with the recovery phrase has the same key and can move the funds.",
+				"To secure the funds, the investigator says, they have to be transferred to a police-controlled wallet.",
+				"Crown counsel puts two questions to the table: what authority allows that transfer, and whether the funds will still be there once you have it."
+			]
+		},
+		{
+			"type": "poll",
+			"id": "6",
+			"question": "Victim payments are in those wallets and can move in seconds. How do you seize the cryptocurrency?",
+			"options": [
+				{
+					"text": "Obtain a digital assets warrant in advance and seize the cryptocurrency pursuant to the warrant at the time of takedown.",
+					"happened": "The warrant is granted on solid grounds.",
+					"problem": "The application takes a month to prepare and delays the takedown of the suspect. A third of the victim payments were moved prior to takedown. The order covers what is left.",
+					"vignette": "warrant",
+					"days": 1,
+					"set": {
+						"Legal compliance": "green",
+						"Asset recovery": "amber"
+					}
+				},
+				{
+					"text": "Seize the cryptocurrency wallet now and apply for a separate warrant to access and transfer the funds.",
+					"happened": "The access order comes nine days later, and the funds are still there.",
+					"problem": "For nine days you hold the wallets but cannot move the funds to safety. Anyone else with the recovery phrase could move them.",
+					"vignette": "wallet",
+					"days": 9,
+					"set": { "Asset recovery": "green" }
+				},
+				{
+					"text": "Transfer the funds to a police wallet immediately and seek authorization afterwards.",
+					"happened": "The funds are in a police wallet twenty minutes after the closet is opened. The money is safe.",
+					"problem": "A judge now has to approve the transfer after the fact, knowing the suspect was in custody and the house was secure. The judge finds that the common law exigency does not authorize seizures for the sole purpose of preserving property. The cryptocurrency was seized unlawfully.",
+					"vignette": "seize",
+					"risk": true,
+					"trial": "bad|Part 6: the court finds that common law exigency does not authorize a seizure only to preserve property. The transferred cryptocurrency was seized unlawfully.",
+					"set": {
+						"Asset recovery": "green",
+						"Legal compliance": "amber"
+					}
+				},
+				{
+					"text": "Leave the funds where they are and watch the blockchain.",
+					"happened": "You observe that half of the victim payments are transferred to an account on a Canadian cryptocurrency exchange. The exchange voluntarily freezes the cryptocurrency while you prepare a restraint and management application to seize the funds.",
+					"problem": "The remaining victim payments are rapidly transferred through a series of cryptocurrency mixers and bridging services. These funds cannot be traced and are never recovered.",
+					"vignette": "drain",
+					"set": {
+						"Asset recovery": "red",
+						"Legal compliance": "green"
+					}
+				}
+			]
+		},
+		{
+			"type": "card",
+			"at": 1620,
+			"part": [ "RPC ASSESSMENT", "THE CROWN DECIDES WHETHER TO PROCEED" ],
+			"media": [ "takedown.ogv", "15-1.jpg", "16-3.jpg", "06-2.jpg", "15-3.jpg" ],
+			"lines": [
+				"tag|RPC ASSESSMENT",
+				"head|The file goes to the Crown.",
+				"Six people are in custody. The file holds the victim's logs, the foreign company's records, two devices and the cold storage wallets.",
+				"All of it was obtained the way this room chose, and Crown counsel now has to defend each step in court.",
+				"Charges are laid. The Crown decides whether to proceed: is there a reasonable prospect of conviction (RPC), and is prosecution in the public interest?"
+			]
+		},
+		{
+			"type": "ending",
+			"base": 45,
+			"tally": "Days from the Dutch seizure to charges: %d",
+			"endings": {
+				"full": {
+					"tag": "OUTCOME",
+					"head": "Six charged. The Crown proceeds on all six.",
+					"media": [ "16-1.jpg", "16-2.jpg" ],
+					"lines": [
+						"good|The evidence is admitted. From the first victim call to the wallet seizure, every step stands up in court.",
+						"The RedLine developers remain abroad, and that part of the case rests with your partners."
+					]
+				},
+				"partial": {
+					"tag": "OUTCOME",
+					"head": "Six charged. The Crown proceeds on two.",
+					"lines": [
+						"warn|It worked on the day. At the Crown's assessment, most of the file did not hold up."
+					]
+				}
+			}
+		},
+		{
+			"type": "final",
+			"part": [ "DEBRIEF", "PANEL DISCUSSION" ],
+			"lines": [
+				"tag|DEBRIEF",
+				"head|Over to the panel.",
+				"Which decision divided your table?",
+				"Where did the pressure of time lead you to a decision you would later have to defend?",
+				"What would you want in place before a file like this arrives?"
+			]
+		}
+	]
+}

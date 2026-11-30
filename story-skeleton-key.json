@@ -1,0 +1,742 @@
+{
+	"_about": "Operation Skeleton Key show script (SuspiciousChestStudios). FICTIONAL, based on four real operations: Slilpp (2021), Genesis Market (2023), LabHost (2024), RedLine/META Operation Magnus (2024). Every name, figure and event here is invented. Beats play in order. 'at' is elapsed seconds on the 45:00 clock. Lines are 'style|text' (styles in ui/dashboard.gd); no prefix means body text. VOICE: the way investigators and Crown counsel actually talk in a briefing: first person plural, plain, professional, no slogans. 'media' is one file or a list from the media folder (sources in media/CREDITS.md). ALL OF IT IS OUR DRAFT, PENDING THE CLIENT'S REVIEW.",
+	"autoplay": true,
+	"name": "OPERATION SKELETON KEY",
+	"file": "JOINT CYBERCRIME TASK FORCE  ·  FILE 26-1028",
+	"slido": "#SKELETONKEY",
+	"beats": [
+		{
+			"type": "call",
+			"lines": [
+				"Barrie, Ontario. A kid downloads a cracked copy of a video game on the family computer.",
+				"The installer runs. Nothing seems to happen.",
+				"Ten seconds later, 61 saved passwords, two credit cards and every open login on that machine are sitting on a server overseas.",
+				"Nobody in the house notices.",
+				"Nine days later the whole package is up for sale. Asking price: ten dollars.",
+				"That computer is one of several million."
+			]
+		},
+		{
+			"type": "title",
+			"text": "OPERATION\nSKELETON KEY"
+		},
+		{
+			"type": "card",
+			"at": 0,
+			"media": [
+				"01-1.jpg",
+				"01-2.jpg",
+				"01-3.jpg"
+			],
+			"cue": "screens_on",
+			"set": {
+				"Victim protection": "amber"
+			},
+			"lines": [
+				"tag|08:40  ·  CALL FROM A PRIVATE SECURITY FIRM",
+				"They've been tracking malware they call ASHFALL. It pulls saved passwords, session cookies and card numbers off infected computers.",
+				"It's rented out by the month. You don't need to be technical to use it.",
+				"Three of its control servers are in a data centre in Toronto.",
+				"warn|It's in your jurisdiction. You have the file."
+			]
+		},
+		{
+			"type": "poll",
+			"id": "1",
+			"question": "The servers are in your jurisdiction. What do you do first?",
+			"options": [
+				{
+					"text": "Get a warrant and seize the servers today.",
+					"happened": "The servers are in the exhibit locker. Everything they were controlling has gone quiet.",
+					"problem": "The operators noticed inside an hour and switched to backups. Nobody captured the system while it was running.",
+					"vignette": "seize",
+					"set": {
+						"Victim protection": "green",
+						"Investigative progress": "amber"
+					},
+					"trial": "warn|Defence: the servers were pulled before anyone recorded what was running on them."
+				},
+				{
+					"text": "Get authorization to copy them quietly, and keep watching.",
+					"happened": "We have full copies under a general warrant. The operators have no idea.",
+					"problem": "People are still getting infected while we watch. Somebody will ask how long we knew.",
+					"vignette": "copy",
+					"set": {
+						"Evidence integrity": "green",
+						"Victim protection": "red"
+					},
+					"trial": "good|The servers were copied under judicial authorization before anyone was tipped off."
+				},
+				{
+					"text": "Call our international partners before we touch anything.",
+					"happened": "Partners are briefed. They've found related servers in four other countries.",
+					"problem": "That took eleven days. In the meantime one of our three servers was wiped and rebuilt.",
+					"vignette": "intel",
+					"set": {
+						"International cooperation": "green",
+						"Evidence integrity": "amber"
+					},
+					"trial": "warn|Defence wants disclosure of everything we told foreign agencies, and when."
+				},
+				{
+					"text": "Put out a public warning and notify the affected companies.",
+					"happened": "The advisory is out. The antivirus vendors have the signatures.",
+					"problem": "The operators read the advisory too. They've changed their setup.",
+					"vignette": "advisory",
+					"set": {
+						"Victim protection": "green",
+						"Investigative progress": "red"
+					}
+				}
+			]
+		},
+		{
+			"type": "inject",
+			"at": 300,
+			"media": [
+				"02-1.jpg",
+				"02-3.jpg"
+			],
+			"title": "STILL SPREADING",
+			"set": {
+				"Victim protection": "red"
+			},
+			"alt": {
+				"var": "Victim protection",
+				"is": "green",
+				"lines": [
+					"The security firm's numbers: new infections in Canada are down since we moved.",
+					"An older batch has staff logins for an Ontario municipality in it."
+				],
+				"set": {
+					"Victim protection": "amber"
+				}
+			},
+			"lines": [
+				"The security firm's numbers: 4,100 new infections in Canada this week.",
+				"One of the new batches has staff logins for an Ontario municipality in it."
+			]
+		},
+		{
+			"type": "card",
+			"at": 600,
+			"media": [
+				"03-1.jpg",
+				"03-2.jpg",
+				"03-3.jpg"
+			],
+			"lines": [
+				"tag|TECH CRIME BRIEFING  ·  WHAT'S ON THE SERVERS",
+				"These servers run the licensing. Every customer's copy of Ashfall has to check in with them to work.",
+				"So there's a customer list: about 3,800 accounts, with usernames, payment records and messaging handles.",
+				"A second product called CINDER runs off the same code and the same servers.",
+				"The developer logs in as HALDEN."
+			]
+		},
+		{
+			"type": "poll",
+			"id": "2",
+			"question": "You can't chase all of it. Where do you put your people?",
+			"options": [
+				{
+					"text": "On the developer. Find out who HALDEN is.",
+					"happened": "We've pulled together HALDEN's accounts, forum posts and payment history.",
+					"problem": "Meanwhile 3,800 customers are still in business.",
+					"vignette": "who",
+					"set": {
+						"Investigative progress": "green",
+						"Attribution": "amber"
+					}
+				},
+				{
+					"text": "On the customers. 3,800 people are renting this.",
+					"happened": "We've gone through the list. About 140 customers trace back to Canadian addresses.",
+					"problem": "It's more than this team can work. And we're no closer to the developer.",
+					"vignette": "customers",
+					"set": {
+						"Investigative progress": "amber"
+					}
+				},
+				{
+					"text": "On the stolen data. Find out where it gets sold.",
+					"happened": "We've followed the stolen data to two criminal marketplaces.",
+					"problem": "Both are hosted overseas. Nothing we hold authorizes us to go there.",
+					"vignette": "servers",
+					"set": {
+						"Investigative progress": "green",
+						"International cooperation": "amber"
+					}
+				},
+				{
+					"text": "On the victims. Find out whose data is in there.",
+					"happened": "The victim data is catalogued. It's several million sets of logins.",
+					"problem": "Now that we know who they are, we have to decide when to tell them.",
+					"vignette": "records",
+					"set": {
+						"Victim protection": "amber",
+						"Investigative progress": "amber"
+					}
+				}
+			]
+		},
+		{
+			"type": "inject",
+			"at": 720,
+			"media": [
+				"04-1.jpg",
+				"04-2.jpg",
+				"04-3.jpg"
+			],
+			"title": "CALL FROM THE DUTCH",
+			"lines": [
+				"Dutch police have found servers run by the same people in the Netherlands.",
+				"They want one coordinated action day, all countries at once.",
+				"warn|They're asking us not to do anything overt before then."
+			]
+		},
+		{
+			"type": "card",
+			"at": 900,
+			"media": [
+				"05-2.jpg",
+				"05-3.jpg"
+			],
+			"lines": [
+				"tag|BRIEFING  ·  THE ACCOUNT TRAIL",
+				"HALDEN registered on a hacking forum years ago using a webmail address.",
+				"The same address was used to open a social media profile, a messaging account and a cloud storage account.",
+				"None of the four companies is in Canada."
+			]
+		},
+		{
+			"type": "poll",
+			"id": "3",
+			"question": "The records are with four foreign companies. How do you get them?",
+			"options": [
+				{
+					"text": "MLAT requests through the central authority.",
+					"happened": "The requests have gone to the International Assistance Group and out to each country.",
+					"problem": "We're told to expect months. Some of those records won't be kept that long.",
+					"vignette": "mlat",
+					"set": {
+						"Legal compliance": "green",
+						"Investigative progress": "amber"
+					},
+					"trial": "good|The foreign account records came in through mutual legal assistance."
+				},
+				{
+					"text": "Preservation requests today. Sort out the formal process after.",
+					"happened": "Three of the four companies have frozen the accounts.",
+					"problem": "Frozen isn't the same as produced. And the fourth company hasn't answered.",
+					"vignette": "preserve",
+					"set": {
+						"Evidence integrity": "green"
+					},
+					"trial": "good|The accounts were preserved before the formal requests were made."
+				},
+				{
+					"text": "Ask our partner agencies to share what they already have.",
+					"happened": "A partner agency sent us the account contents, police to police.",
+					"problem": "It came as intelligence. Whether we can put it in front of a judge is another question.",
+					"vignette": "partners",
+					"set": {
+						"Investigative progress": "green",
+						"Legal compliance": "amber"
+					},
+					"trial": "warn|Defence wants disclosure of what foreign partners shared as intelligence, and how we used it."
+				},
+				{
+					"text": "Stick to open sources. Usernames, photos, old posts.",
+					"happened": "The open-source work lines up: same usernames, same photos, same reused passwords.",
+					"problem": "No company has confirmed who actually controls those accounts.",
+					"vignette": "source",
+					"set": {
+						"Attribution": "amber"
+					},
+					"trial": "warn|Defence: the identification rests on internet research that no provider has confirmed."
+				}
+			]
+		},
+		{
+			"type": "inject",
+			"at": 1080,
+			"media": [
+				"06-1.jpg",
+				"06-2.jpg",
+				"06-3.jpg"
+			],
+			"title": "WHAT'S IN THE CLOUD ACCOUNT",
+			"set": {
+				"Attribution": "green"
+			},
+			"alt": {
+				"var": "Legal compliance",
+				"is": "amber",
+				"lines": [
+					"A partner agency tells us the cloud account has photos of a government ID.",
+					"Name on the ID: Anton Vess. He lives in a country that doesn't extradite its own citizens.",
+					"warn|We have a name. We don't yet have it in a form a Canadian court will accept."
+				],
+				"set": {
+					"Attribution": "amber"
+				}
+			},
+			"lines": [
+				"The cloud account has photos of a government ID and a lot of personal pictures.",
+				"Name on the ID: Anton Vess.",
+				"He lives in a country that doesn't extradite its own citizens."
+			]
+		},
+		{
+			"type": "card",
+			"at": 1200,
+			"media": [
+				"07-2.jpg",
+				"07-3.jpg"
+			],
+			"lines": [
+				"tag|BRIEFING  ·  WHERE IT GETS SOLD",
+				"KEYRING sells stolen usernames and passwords in bulk. About 80 million are listed.",
+				"MIRROR MARKET sells the victim's whole browser: cookies, saved logins, device fingerprint.",
+				"The buyer loads it and the bank's website sees the victim. No password, no two-factor prompt.",
+				"Both sites take cryptocurrency only."
+			]
+		},
+		{
+			"type": "poll",
+			"id": "4",
+			"question": "Two marketplaces, both overseas. What's the approach?",
+			"options": [
+				{
+					"text": "Undercover buys. Prove what they're selling.",
+					"happened": "Twelve undercover buys done. We got stolen Canadian logins every time.",
+					"problem": "Every buy puts money in their pocket. Each one has to be authorized and documented.",
+					"vignette": "buy",
+					"set": {
+						"Evidence integrity": "green",
+						"Legal compliance": "amber"
+					},
+					"trial": "warn|Defence challenges the authorization for the undercover purchases and how they were carried out."
+				},
+				{
+					"text": "Follow the money. Trace the crypto.",
+					"happened": "We traced the payments through 40 wallets to two exchanges.",
+					"problem": "Both exchanges are overseas. Getting their customer records means more formal requests.",
+					"vignette": "trace",
+					"set": {
+						"Investigative progress": "green",
+						"Asset recovery": "amber"
+					},
+					"trial": "warn|Defence challenges the cryptocurrency tracing and who it actually points to."
+				},
+				{
+					"text": "Find the servers and seize them.",
+					"happened": "The servers are located, in two partner countries. Seizure is set for the action day.",
+					"problem": "Servers tell you what the site did. They don't tell you who ran it.",
+					"vignette": "seize",
+					"set": {
+						"Investigative progress": "green",
+						"Attribution": "amber"
+					}
+				},
+				{
+					"text": "Go after the biggest sellers.",
+					"happened": "We've profiled the top twenty sellers. Three of them sell nothing but Ashfall data.",
+					"problem": "All we have for any of them is a username.",
+					"vignette": "widen",
+					"set": {
+						"Attribution": "amber"
+					}
+				}
+			]
+		},
+		{
+			"type": "inject",
+			"at": 1380,
+			"media": [
+				"08-1.jpg",
+				"08-2.jpg",
+				"08-3.jpg"
+			],
+			"title": "IT'S BEEN USED HERE",
+			"set": {
+				"Victim protection": "red"
+			},
+			"lines": [
+				"A regional utility in Ontario has been hit. The intruder came in on a real employee login, with a valid session cookie.",
+				"Ashfall took that login off the employee's home computer. It sold on MIRROR MARKET for 14 dollars.",
+				"alert|Whoever bought it deployed ransomware."
+			]
+		},
+		{
+			"type": "card",
+			"at": 1500,
+			"media": [
+				"09-1.jpg",
+				"09-2.jpg",
+				"09-3.jpg"
+			],
+			"lines": [
+				"tag|BRIEFING  ·  WHO'S BUYING",
+				"Records from MIRROR MARKET show 59,000 registered buyers.",
+				"About 600 look to be in Canada. Most bought fewer than five profiles.",
+				"Some of them are youths."
+			]
+		},
+		{
+			"type": "poll",
+			"id": "5",
+			"question": "About 600 buyers in Canada. Who do you go after?",
+			"options": [
+				{
+					"text": "All of them. Warrants and arrests.",
+					"happened": "There's an operational plan for 600 targets.",
+					"problem": "It takes every investigator we have. Everything else on this file stops.",
+					"vignette": "sweep",
+					"set": {
+						"Investigative progress": "red",
+						"Legal compliance": "amber"
+					}
+				},
+				{
+					"text": "Only the heaviest buyers.",
+					"happened": "We've picked 22 high-volume buyers for search warrants and arrest.",
+					"problem": "The other 580 or so carry on.",
+					"vignette": "arrest",
+					"set": {
+						"Investigative progress": "green"
+					}
+				},
+				{
+					"text": "Charge the heavy buyers. Knock on the door of the rest.",
+					"happened": "Twenty-two arrests are planned, with warning visits for the low-end buyers.",
+					"problem": "People say things at the door. Those statements will be argued over.",
+					"vignette": "knock",
+					"set": {
+						"Investigative progress": "green",
+						"Legal compliance": "amber"
+					},
+					"trial": "warn|Defence challenges statements made at the door: voluntariness, caution and right to counsel."
+				},
+				{
+					"text": "Leave the buyers. Put everything on the administrators.",
+					"happened": "The buyers are parked. The administrator file gets the extra bodies.",
+					"problem": "We know who 600 offenders are and we're not dealing with them.",
+					"vignette": "shelve",
+					"set": {
+						"Attribution": "amber",
+						"Victim protection": "amber"
+					}
+				}
+			]
+		},
+		{
+			"type": "inject",
+			"at": 1680,
+			"media": [
+				"10-1.jpg",
+				"10-2.jpg",
+				"10-3.jpg"
+			],
+			"title": "A THIRD SERVICE",
+			"lines": [
+				"The buyers keep mentioning something called BAITWORKS.",
+				"For a monthly fee it gives you working copies of Canadian bank and courier websites, and passes along the one-time codes as the victim types them.",
+				"The stolen data tells them who to target.",
+				"warn|The payment records say it's being run out of Ontario."
+			]
+		},
+		{
+			"type": "card",
+			"at": 1800,
+			"media": [
+				"11-1.jpg",
+				"11-2.jpg",
+				"11-3.jpg"
+			],
+			"lines": [
+				"tag|BRIEFING  ·  BAITWORKS",
+				"About 10,000 subscribers worldwide. They've put up 40,000 fake sites.",
+				"A British police service is leading the international file. They have a copy of the subscriber database.",
+				"The person we believe runs it lives in our jurisdiction."
+			]
+		},
+		{
+			"type": "poll",
+			"id": "6",
+			"question": "The administrator lives here. What do you do?",
+			"options": [
+				{
+					"text": "Arrest now and seize every device.",
+					"happened": "He's in custody. The devices were seized under warrant.",
+					"problem": "Word got around the subscribers within hours. Partner files overseas got cut short.",
+					"vignette": "home",
+					"set": {
+						"Attribution": "green",
+						"International cooperation": "red"
+					},
+					"trial": "good|The administrator's devices were seized under warrant at the time of arrest."
+				},
+				{
+					"text": "Hold off until the international action day.",
+					"happened": "The arrest is booked for the action day.",
+					"problem": "The service keeps running for six more weeks, and people keep losing money.",
+					"vignette": "parallel",
+					"set": {
+						"International cooperation": "green",
+						"Victim protection": "amber"
+					}
+				},
+				{
+					"text": "Surveillance first. See who he's working with.",
+					"happened": "Surveillance identified two associates.",
+					"problem": "He got nervous and started deleting.",
+					"vignette": "messages",
+					"set": {
+						"Investigative progress": "green",
+						"Evidence integrity": "amber"
+					},
+					"trial": "warn|Defence: data was deleted while police had him under surveillance."
+				},
+				{
+					"text": "Make a formal request for the British subscriber database.",
+					"happened": "The request is in. The British will provide the database in evidentiary form.",
+					"problem": "It won't get here until after the action day.",
+					"vignette": "mlat",
+					"set": {
+						"Legal compliance": "green",
+						"Investigative progress": "amber"
+					},
+					"trial": "good|The subscriber database came through a formal request."
+				}
+			]
+		},
+		{
+			"type": "inject",
+			"at": 1980,
+			"media": [
+				"12-1.jpg",
+				"12-2.jpg",
+				"12-3.jpg"
+			],
+			"title": "THEY'RE MOVING",
+			"lines": [
+				"The Ashfall operators have started shifting the licensing to new servers.",
+				"Best estimate is 72 hours before the old ones are abandoned.",
+				"alert|Six countries go together, or it doesn't work."
+			]
+		},
+		{
+			"type": "card",
+			"at": 2100,
+			"media": [
+				"13-1.jpg",
+				"13-3.jpg"
+			],
+			"lines": [
+				"tag|ACTION DAY  ·  28 OCTOBER",
+				"Servers seized in three countries. Domains redirected. Their messaging channels are ours.",
+				"We have the full Ashfall and Cinder customer database.",
+				"The charges against Anton Vess are ready to be unsealed."
+			]
+		},
+		{
+			"type": "poll",
+			"id": "7",
+			"question": "It's done. How do you tell the world?",
+			"options": [
+				{
+					"text": "Go loud. A seizure banner, and a video showing customer usernames.",
+					"happened": "The banner and the video are up. Customer usernames are on screen.",
+					"problem": "Everybody knows now. Some customers are destroying their devices tonight.",
+					"vignette": "notice",
+					"set": {
+						"Victim protection": "green",
+						"Investigative progress": "amber"
+					}
+				},
+				{
+					"text": "Go quiet. Seize it and say nothing.",
+					"happened": "Everything is seized. No announcement.",
+					"problem": "Customers think it's an outage and wait. Victims don't know anything happened.",
+					"vignette": "shelve",
+					"set": {
+						"Evidence integrity": "green",
+						"Victim protection": "red"
+					}
+				},
+				{
+					"text": "Message every customer directly: we know who you are.",
+					"happened": "3,800 customers got a message from us on their own channel.",
+					"problem": "Crown has questions about what those messages do to later prosecutions.",
+					"vignette": "dm",
+					"set": {
+						"Investigative progress": "green",
+						"Legal compliance": "amber"
+					},
+					"trial": "warn|Defence challenges the messages police sent to suspects through the seized channels."
+				},
+				{
+					"text": "Unseal the charges against the developer first.",
+					"happened": "The charges against Anton Vess are public, with a reward.",
+					"problem": "He's still overseas and nobody can arrest him.",
+					"vignette": "warrant",
+					"set": {
+						"Attribution": "green",
+						"International cooperation": "amber"
+					}
+				}
+			]
+		},
+		{
+			"type": "inject",
+			"at": 2280,
+			"media": [
+				"14-1.jpg",
+				"14-2.jpg",
+				"14-3.jpg"
+			],
+			"title": "STILL FOR SALE",
+			"set": {
+				"Victim protection": "red"
+			},
+			"lines": [
+				"Two weeks after the action day, logins stolen before it are turning up on other marketplaces.",
+				"If the password wasn't changed, it still works. If the cookie hasn't expired, it still works.",
+				"alert|The servers are gone. What they stole is still out there."
+			]
+		},
+		{
+			"type": "poll",
+			"id": "8",
+			"question": "Millions of stolen logins are still out there. How do you tell the victims?",
+			"options": [
+				{
+					"text": "A public website where people can check for themselves.",
+					"happened": "The checking site is live.",
+					"problem": "It only helps the people who hear about it.",
+					"vignette": "portal",
+					"set": {
+						"Victim protection": "amber"
+					}
+				},
+				{
+					"text": "Through the companies. Banks, email providers and employers force the resets.",
+					"happened": "The lists went to the providers under agreement. They're forcing password resets.",
+					"problem": "We've handed victims' data to private companies. We need to be able to say on what authority.",
+					"vignette": "reset",
+					"set": {
+						"Victim protection": "green",
+						"Legal compliance": "amber"
+					},
+					"trial": "warn|Defence wants disclosure of the terms on which seized data went to private companies."
+				},
+				{
+					"text": "Police notify each victim directly.",
+					"happened": "Direct notification has started with the highest-risk victims.",
+					"problem": "At this pace it takes years.",
+					"vignette": "notify",
+					"set": {
+						"Victim protection": "amber",
+						"Investigative progress": "amber"
+					}
+				},
+				{
+					"text": "It's evidence. Hold it and notify after trial.",
+					"happened": "The data is sealed as an exhibit.",
+					"problem": "Those accounts stay exposed until then.",
+					"vignette": "evidence",
+					"set": {
+						"Evidence integrity": "green",
+						"Victim protection": "red"
+					}
+				}
+			]
+		},
+		{
+			"type": "card",
+			"at": 2400,
+			"media": [
+				"15-1.jpg",
+				"15-2.jpg",
+				"15-3.jpg"
+			],
+			"lines": [
+				"title|EIGHTEEN MONTHS LATER",
+				"A second accused, Davit Sarian, has been extradited from a third country.",
+				"The Baitworks administrator is before the Ontario Court of Justice.",
+				"Anton Vess is still overseas.",
+				"Crown is getting ready for trial."
+			]
+		},
+		{
+			"type": "trial",
+			"media": [
+				"16-1.jpg",
+				"16-2.jpg",
+				"16-3.jpg"
+			],
+			"lines": [
+				"warn|Defence: prove who was at the keyboard.",
+				"warn|Defence wants disclosure of everything that came from foreign partners.",
+				"warn|Defence challenges continuity of server copies made in three countries.",
+				"warn|Delay: eighteen months in, the Jordan clock is running.",
+				"warn|Defence challenges the authority for handling victims' data."
+			]
+		},
+		{
+			"type": "poll",
+			"id": "9",
+			"question": "What is your greatest concern before proceeding to trial?",
+			"options": [
+				{
+					"text": "Charter compliance and the legality of how the evidence was collected."
+				},
+				{
+					"text": "Authenticity and continuity of digital evidence gathered in several countries."
+				},
+				{
+					"text": "Attribution: proving who was at the keyboard."
+				},
+				{
+					"text": "Disclosure of international and intelligence material."
+				},
+				{
+					"text": "The victims: millions affected, few able to testify."
+				}
+			]
+		},
+		{
+			"type": "card",
+			"lines": [
+				"tag|WHERE THIS COMES FROM",
+				"This scenario is made up. The names, numbers and events were invented for training.",
+				"dim|It borrows from four real international operations:",
+				"Slilpp credential marketplace, 2021.",
+				"Genesis Market, Operation Cookie Monster, 2023.",
+				"LabHost phishing service, 2024.",
+				"RedLine and META infostealers, Operation Magnus, 2024."
+			]
+		},
+		{
+			"type": "final",
+			"at": 2700,
+			"head": "THE SERVERS ARE GONE. THE STOLEN DATA ISN'T.",
+			"question": "If you could go back to the first five minutes, would you make the same calls?",
+			"endings": {
+				"strong": [
+					"STRONG FILE",
+					"Infrastructure is down. Accused are before the courts. Victims have been told. The foreign evidence came in properly. Crown still has to prove it beyond a reasonable doubt."
+				],
+				"mixed": [
+					"GOOD OPERATION, HARD PROSECUTION",
+					"Infrastructure is down and some accused are before the courts. There are gaps in how evidence was obtained, in attribution or in disclosure. Crown still has to prove it beyond a reasonable doubt."
+				],
+				"compromised": [
+					"FILE IN TROUBLE",
+					"Evidence was lost. The main accused is out of reach. Relations with partners are strained. Victims are still exposed."
+				]
+			}
+		}
+	]
+}

@@ -1,0 +1,164 @@
+INSTRUCTIONS FOR SLIDO AI
+Create one multiple-choice poll for each question below, in this order. Use the question text and the option text exactly as written, word for word, with no rewording, shortening, emojis or extra options. Keep the options in the order given and label them A, B, C, D. Each participant picks one option. Do not mark any option as correct. Do not show results to participants until the presenter reveals them. The RESULT and OUTSTANDING ISSUE lines are for context only: do not put them in the polls.
+
+============================================================
+DECISION 1
+QUESTION: You have four victim files. Which one do you investigate first?
+
+A. A cloned voice posing as the help desk talked an employee into installing remote support software.
+B. A deepfake video call from the "CFO" instructed finance staff to wire funds and share logins.
+C. An AI-written email, built from scraped social media, delivered a fake invoice.
+D. A fake persona befriended a staff member online over several weeks, then sent the link.
+
+OUTCOMES (context only, not for the poll):
+
+A. A cloned voice posing as the help desk talked an employee into installing remote support software.
+RESULT: You obtain the call recording and the phone records. The call came from a number spoofed to look like the company's own help desk.
+OUTSTANDING ISSUE: A cloned voice identifies no one. Tracing the spoofed number needs a production order to the carrier, and its records take five days to arrive.
+
+B. A deepfake video call from the "CFO" instructed finance staff to wire funds and share logins.
+RESULT: You recover the video file and the meeting logs, which the firm did not know it kept. The fake CFO joined from an IP address outside Canada.
+OUTSTANDING ISSUE: Until the finance staff are ruled out as insiders, they are suspects as well as witnesses. Interviewing them and checking their accounts takes a week.
+
+C. An AI-written email, built from scraped social media, delivered a fake invoice.
+RESULT: You obtain the email headers and the attachment. Its hash matches one RedLine account in the partners' package, a direct link to a customer.
+OUTSTANDING ISSUE: It is your strongest link, but a jury will need an expert to explain it. The forensic report on the attachment takes two days.
+
+D. A fake persona befriended a staff member online over several weeks, then sent the link.
+RESULT: You obtain six weeks of messages between the clerk and the fake friend. Their timing points to a sender working overnight, Ontario time.
+OUTSTANDING ISSUE: The messages are personal, and all of them must be disclosed to the defence. Reviewing them takes four days, and the clerk is losing trust in you.
+
+============================================================
+DECISION 2
+QUESTION: Which part of the supply chain do you pursue?
+
+A. Follow the cryptocurrency used to buy the stealer on a dark web market.
+B. Pursue the stolen data being sold on a forum to unknown buyers.
+C. Pursue both the broker who sold the access and the suspects who bought it.
+D. Go after the bulletproof host (a hosting company that ignores police requests) hiding the command server.
+
+OUTCOMES (context only, not for the poll):
+
+A. Follow the cryptocurrency used to buy the stealer on a dark web market.
+RESULT: You follow the payment. The seller is unidentified, so the money is your only lead.
+OUTSTANDING ISSUE: It is the only lead at this level. If the payment trail stops, so does this line of inquiry.
+
+B. Pursue the stolen data being sold on a forum to unknown buyers.
+RESULT: You pursue the forum sales. The listings keep turning up more victims.
+OUTSTANDING ISSUE: More victims means more notifications, and every one of them is another turnover decision.
+
+C. Pursue both the broker who sold the access and the suspects who bought it.
+RESULT: You run the broker and the buyers as separate investigations.
+OUTSTANDING ISSUE: At trial, each group will blame the other.
+
+D. Go after the bulletproof host (a hosting company that ignores police requests) hiding the command server.
+RESULT: You pursue the infrastructure. Taking down the server would cut off every affiliate using it.
+OUTSTANDING ISSUE: The host answers to its own country's courts, and a takedown needs that country's cooperation.
+
+============================================================
+DECISION 3
+QUESTION: You need the victim's logs and server images. How do you get them?
+
+A. Obtain a production order to the victim for the logs and images before taking anything.
+B. Take the material on consent, with the victim's counsel present.
+C. Ask the victim's cloud or IT provider directly, without a production order.
+D. Seize the victim's servers under warrant.
+
+OUTCOMES (context only, not for the poll):
+
+A. Obtain a production order to the victim for the logs and images before taking anything.
+RESULT: The order is signed four days later, and everything is produced under it.
+OUTSTANDING ISSUE: For those four days the victim keeps running the same servers, and the oldest logs are overwritten.
+
+B. Take the material on consent, with the victim's counsel present.
+RESULT: You have the logs and the images the next day.
+OUTSTANDING ISSUE: Their counsel now says consent extended only to the firewall logs, and is claiming privilege over part of the image. The firewall logs also contain IP addresses associated with the suspects. At trial, the defence brings a Section 8 application to exclude these logs based on the ruling in Bykovets.
+
+C. Ask the victim's cloud or IT provider directly, without a production order.
+RESULT: The provider will not act without an order. Once you have one, it produces clean copies.
+OUTSTANDING ISSUE: The victim learns from its provider that police have been asking about it, and relations cool.
+
+D. Seize the victim's servers under warrant.
+RESULT: You have everything, including the original hardware.
+OUTSTANDING ISSUE: The company is offline for three days. Its lawyers file a challenge, and the story is in the news.
+
+============================================================
+DECISION 4
+QUESTION: The company says Canadian law does not apply to it. How do you get the records?
+
+A. Ask the International Assistance Group to send an MLAT request to the company's home country.
+B. Obtain a Canadian production order, relying on the company's virtual presence in Canada.
+C. Ask for voluntary compliance through the company's Canadian counsel.
+D. Use the records from the Dutch and FBI seizure instead.
+
+OUTCOMES (context only, not for the poll):
+
+A. Ask the International Assistance Group to send an MLAT request to the company's home country.
+RESULT: The International Assistance Group sends the request to the other country's central authority.
+OUTSTANDING ISSUE: It will take months, and you have no say over whether the records are kept in the meantime.
+
+B. Obtain a Canadian production order, relying on the company's virtual presence in Canada.
+RESULT: The order is issued in two days and served.
+OUTSTANDING ISSUE: The company has applied to set it aside. The question is still open at the Supreme Court, and this file could be the one that settles it.
+
+C. Ask for voluntary compliance through the company's Canadian counsel.
+RESULT: Their counsel sends over account records within the week, as a courtesy.
+OUTSTANDING ISSUE: The company decides what to send, and nothing compels it to send the rest. You also asked without an order, and the defence brings a Section 8 application at trial to exclude the records.
+
+D. Use the records from the Dutch and FBI seizure instead.
+RESULT: The partners share what they seized, under their own orders. It covers part of what you need.
+OUTSTANDING ISSUE: It covers only what was on those three servers and what the partners can share. What is missing is the material on your suspects.
+
+============================================================
+DECISION 5
+QUESTION: A locked phone and a locked laptop. How do you get in?
+
+A. Seek a court order requiring him to disclose the passcode.
+B. Obtain a warrant authorizing police to use his fingerprint or face to unlock the phone at arrest.
+C. Install a pole camera outside his residence and covertly record him entering the passcode before the arrest.
+D. Rely on forensic tools, or wait for a vulnerability, without compelling him.
+
+OUTCOMES (context only, not for the poll):
+
+A. Seek a court order requiring him to disclose the passcode.
+RESULT: He complies. The phone is open.
+OUTSTANDING ISSUE: You compel him to disclose the password and then use it against him. At trial, the court finds that this was a violation of his Section 7 right to pre-trial silence and excludes all evidence from the phone.
+
+B. Obtain a warrant authorizing police to use his fingerprint or face to unlock the phone at arrest.
+RESULT: The phone is unlocked in the driveway.
+OUTSTANDING ISSUE: The courts have not settled how the Charter treats a compelled fingerprint. His trial may be where they do.
+
+C. Install a pole camera outside his residence and covertly record him entering the passcode before the arrest.
+RESULT: Surveillance records him entering his passcode. The laptop uses the same code.
+OUTSTANDING ISSUE: Nothing was compelled. The argument moves to Section 8 and whether he had a reasonable expectation of privacy while typing it.
+
+D. Rely on forensic tools, or wait for a vulnerability, without compelling him.
+RESULT: The lab opens the laptop after five weeks. The phone is still locked.
+OUTSTANDING ISSUE: It is the strongest Charter position available. You may also go to trial without the phone.
+
+============================================================
+DECISION 6
+QUESTION: Victim payments are in those wallets and can move in seconds. How do you seize the cryptocurrency?
+
+A. Obtain a digital assets warrant in advance and seize the cryptocurrency pursuant to the warrant at the time of takedown.
+B. Seize the cryptocurrency wallet now and apply for a separate warrant to access and transfer the funds.
+C. Transfer the funds to a police wallet immediately and seek authorization afterwards.
+D. Leave the funds where they are and watch the blockchain.
+
+OUTCOMES (context only, not for the poll):
+
+A. Obtain a digital assets warrant in advance and seize the cryptocurrency pursuant to the warrant at the time of takedown.
+RESULT: The warrant is granted on solid grounds.
+OUTSTANDING ISSUE: The application takes a month to prepare and delays the takedown of the suspect. A third of the victim payments were moved prior to takedown. The order covers what is left.
+
+B. Seize the cryptocurrency wallet now and apply for a separate warrant to access and transfer the funds.
+RESULT: The access order comes nine days later, and the funds are still there.
+OUTSTANDING ISSUE: For nine days you hold the wallets but cannot move the funds to safety. Anyone else with the recovery phrase could move them.
+
+C. Transfer the funds to a police wallet immediately and seek authorization afterwards.
+RESULT: The funds are in a police wallet twenty minutes after the closet is opened. The money is safe.
+OUTSTANDING ISSUE: A judge now has to approve the transfer after the fact, knowing the suspect was in custody and the house was secure. The judge finds that the common law exigency does not authorize seizures for the sole purpose of preserving property. The cryptocurrency was seized unlawfully.
+
+D. Leave the funds where they are and watch the blockchain.
+RESULT: You observe that half of the victim payments are transferred to an account on a Canadian cryptocurrency exchange. The exchange voluntarily freezes the cryptocurrency while you prepare a restraint and management application to seize the funds.
+OUTSTANDING ISSUE: The remaining victim payments are rapidly transferred through a series of cryptocurrency mixers and bridging services. These funds cannot be traced and are never recovered.
